@@ -1,0 +1,1 @@
+This is a fan-made project. Ultraman Fighting Evolution 3 is owned by Tsuburaya and Banpresto.
