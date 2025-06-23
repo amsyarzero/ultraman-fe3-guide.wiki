@@ -46,6 +46,27 @@ Get A rank in Twin Tail & Gudon stage.
 
 ### Redking レッドキング
 
-
 ### Zetton ゼットン
-Get A rank in Zetton stage. 
+Get A rank in Zetton stage.
+
+## Stages
+### Gomora stage
+Get **B rank** in Zetton stage.
+
+### Silverbloome stage
+Get **B rank** in Alien Magma stage. (Alien Magma will escape if its health is more than 0)
+
+### Evil Tiga stage
+Get **B rank** in Golza stage.
+
+### Gatanozoa stage
+Get **B rank** in Evil Tiga stage.
+
+### Fake Dyna stage
+Get **B rank** in Reicubas stage.
+
+### Agul stage
+Get **B rank** in GanQ stage.
+
+### 10 Cities Stage
+Get **B rank** on all the original 10 missions i.e. the default ones.
